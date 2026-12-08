@@ -5,15 +5,10 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/francisco-oliveira-35aa85261/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0F0C14?style=for-the-badge&logo=linkedin&logoColor=B8FF00" alt="LinkedIn" />
-    </a>
-    <a href="mailto:francisco.neto05@proton.me">
-      <img src="https://img.shields.io/badge/Email-0F0C14?style=for-the-badge&logo=protonmail&logoColor=B8FF00&v=1" alt="Email" />
-    </a>
-    <a href="https://github.com/ich-francisco/Portfolio-Francisco" target="_blank">
-      <img src="https://img.shields.io/badge/Portfólio-56018F?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfólio" />
-    </a>
+    <a href="https://www.linkedin.com/in/francisco-oliveira-35aa85261/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0F0C14?style=for-the-badge&logo=linkedin&logoColor=B8FF00" alt="LinkedIn" /></a>
+    <a href="mailto:francisco.neto05@proton.me"><img src="https://img.shields.io/badge/Email-0F0C14?style=for-the-badge&logo=protonmail&logoColor=B8FF00" alt="Email" /></a>
+    <a href="https://github.com/ich-francisco/Portfolio-Francisco" target="_blank"><img src="https://img.shields.io/badge/Portfólio-56018F?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfólio" /></a>
+  </p>
   </p>
 </div>
 
